@@ -295,7 +295,7 @@ final class Masking
 				// as text: split into pairs again, a value like a=a=a=… would be taken apart level by level, each a copy
 				$masked = $this->maskString($this->maskDocuments($value, $depth + 1), $depth + 1, false);
 				// the masking of a value, e.g. one that is no UTF-8, leaves an error of PCRE that the call around keeps reporting
-				preg_match('~~', '');
+				preg_match('~~', ''); // @phpstan-ignore function.resultUnused (called for clearing the error)
 				return $prefix
 					. $encodedKey
 					. '='

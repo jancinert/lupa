@@ -40,8 +40,8 @@ final class ContainerReader
 	{
 		$this->container = $container;
 		/**
-		 * The protected metadata of the container, whose shape nette/di does not declare.
-		 * @var array{array<string, string>, array<string, array<string, mixed>>, array<string, array<int, list<string>>>, array<string, string>, array<mixed>, array<mixed>} $internals
+		 * The protected metadata of the container, in the shape nette/di 3 declares, to which that of nette/di 2.4 is converted.
+		 * @var array{array<string, string>, array<string, array<string, mixed>>, array<class-string, array<int, list<string>>>, array<string, string>, array<mixed>, array<object>} $internals
 		 */
 		$internals = \Closure::bind(
 			function (): array {

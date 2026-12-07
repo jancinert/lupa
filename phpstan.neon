@@ -37,6 +37,7 @@ parameters:
 		-
 			identifier: new.noConstructor
 			path: src/DI/DatabaseExtension.php # the Statement of nette/di 2.4, an alias in nette/di 3
+			reportUnmatched: false # in CI, the rules of Nette load the alias and so see the constructor
 		-
 			identifier: function.alreadyNarrowedType
 			paths:
